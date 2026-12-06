@@ -2,10 +2,42 @@
 <html>
   <head>
     <meta charset="UTF-8" />
-    <title>Hello World!</title>
+    <title>Calci</title>
+    <link rel="stylesheet" href="style.css">
   <script defer src="/main_window/index.js"></script></head>
   <body>
-    <h1>💖 Hello World!</h1>
-    <p>Welcome to your Electron application.</p>
+    <div id="display">0</div>
+    <div id="container">
+      <div class="row row-1">
+        <div class="col-3"><button id="clear">AC</button></div>
+        <div class="col-3"><button id="erase">⌫</button></div>
+        <div class="col-3"><button id="modulo">%</button></div>
+        <div class="col-3"><button id="divide">÷</button></div>
+      </div>
+      <div class="row row-2">
+        <div class="col-3"><button id="seven">7</button></div>
+        <div class="col-3"><button id="eight">8</button></div>
+        <div class="col-3"><button id="nine">9</button></div>
+        <div class="col-3"><button id="multiply">×</button></div>
+      </div>  
+      <div class="row row-3">
+        <div class="col-3"><button id="four">4</button></div>
+        <div class="col-3"><button id="five">5</button></div>
+        <div class="col-3"><button id="six">6</button></div>
+        <div class="col-3"><button id="subtract">-</button></div>
+      </div>
+      <div class="row row-4">
+        <div class="col-3"><button id="one">1</button></div>
+        <div class="col-3"><button id="two">2</button></div>
+        <div class="col-3"><button id="three">3</button></div>
+        <div class="col-3"><button id="add">+</button></div>    
+      </div>
+      <div class="row row-5">
+        <div class="col-3"><button id="toggle">+/-</button></div>
+        <div class="col-3"><button id="zero">0</button></div>
+        <div class="col-3"><button id="decimal">.</button></div>
+        <div class="col-3"><button id="equals">=</button></div>
+      </div>
+    </div>
   </body>
 </html>
