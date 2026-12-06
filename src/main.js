@@ -10,11 +10,11 @@ const createWindow = () => {
   // Create the browser window.
   const mainWindow = new BrowserWindow({
     width: 400,
-    height: 720,
+    height: 740,
     minWidth: 400,
     maxWidth: 400,
-    minHeight: 720,
-    maxHeight: 720,
+    minHeight: 740,
+    maxHeight: 740,
 
     autoHideMenuBar: true,
 
