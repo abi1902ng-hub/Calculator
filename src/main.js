@@ -9,12 +9,19 @@ if (started) {
 const createWindow = () => {
   // Create the browser window.
   const mainWindow = new BrowserWindow({
-    height: 600,
-    width: 800,
+    width: 400,
+    height: 720,
+    minWidth: 400,
+    maxWidth: 400,
+    minHeight: 720,
+    maxHeight: 720,
+
+    autoHideMenuBar: true,
+
     webPreferences: {
-      preload: MAIN_WINDOW_PRELOAD_WEBPACK_ENTRY,
+        preload: MAIN_WINDOW_PRELOAD_WEBPACK_ENTRY,
     },
-  });
+});
 
   // and load the index.html of the app.
   mainWindow.loadURL(MAIN_WINDOW_WEBPACK_ENTRY);

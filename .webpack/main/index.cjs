@@ -1033,10 +1033,6 @@ module.exports = require("util");
 /******/ 		Object.defineProperties(exports, { [Symbol.toStringTag]: { value: 'Module' }, __esModule: { value: true } });
 /******/ 	};
 /******/ 	
-/******/ 	/* webpack/runtime/compat */
-/******/ 	
-/******/ 	if (typeof __webpack_require__ !== 'undefined') __webpack_require__.ab = __dirname + "/native_modules/";
-/******/ 	
 /************************************************************************/
 let __webpack_exports__ = {};
 // This entry needs to be wrapped in an IIFE because it needs to be in strict mode.
@@ -1060,12 +1056,19 @@ if ((electron_squirrel_startup__WEBPACK_IMPORTED_MODULE_1___default())) {
 const createWindow = () => {
   // Create the browser window.
   const mainWindow = new electron__WEBPACK_IMPORTED_MODULE_0__.BrowserWindow({
-    height: 600,
-    width: 800,
+    width: 400,
+    height: 720,
+    minWidth: 400,
+    maxWidth: 400,
+    minHeight: 720,
+    maxHeight: 720,
+
+    autoHideMenuBar: true,
+
     webPreferences: {
-      preload: 'C:\\Users\\abi19\\OneDrive\\Desktop\\calci\\.webpack\\renderer\\main_window\\preload.cjs',
+        preload: 'C:\\Users\\abi19\\OneDrive\\Desktop\\calci\\.webpack\\renderer\\main_window\\preload.cjs',
     },
-  });
+});
 
   // and load the index.html of the app.
   mainWindow.loadURL('http://localhost:3000/main_window/index.html');
