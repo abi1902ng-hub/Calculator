@@ -9,37 +9,37 @@
     
     <div class="container">
       <div class="row row-0">
-        <div class="col-12"><div class="display">0</div></div>
+        <div class="col-12"><div class="display" id="display">0</div></div>
       </div>
       <div class="row row-1">
-        <div class="col-3"><button id="clear">AC</button></div>
-        <div class="col-3"><button id="modulo">%</button></div>
-        <div class="col-3"><button id="divide">÷</button></div>
+        <div class="col-3"><button id="clear" onclick="allclear()">AC</button></div>
+        <div class="col-3"><button id="modulo" onclick="oper='%'">%</button></div>
+        <div class="col-3"><button id="divide" onclick="oper='/'">÷</button></div>
         <div class="col-3"><button id="erase">⌫</button></div>
       </div>
       <div class="row row-2">
-        <div class="col-3"><button id="seven">7</button></div>
-        <div class="col-3"><button id="eight">8</button></div>
-        <div class="col-3"><button id="nine">9</button></div>
-        <div class="col-3"><button id="multiply">×</button></div>
+        <div class="col-3"><button id="seven" onclick="input(7)">7</button></div>
+        <div class="col-3"><button id="eight" onclick="input(8)">8</button></div>
+        <div class="col-3"><button id="nine" onclick="input(9)">9</button></div>
+        <div class="col-3"><button id="multiply" onclick="oper='*'">×</button></div>
       </div>  
       <div class="row row-3">
-        <div class="col-3"><button id="four">4</button></div>
-        <div class="col-3"><button id="five">5</button></div>
-        <div class="col-3"><button id="six">6</button></div>
-        <div class="col-3"><button id="subtract">-</button></div>
+        <div class="col-3"><button id="four" onclick="input(4)">4</button></div>
+        <div class="col-3"><button id="five" onclick="input(5)">5</button></div>
+        <div class="col-3"><button id="six" onclick="input(6)">6</button></div>
+        <div class="col-3"><button id="subtract" onclick="oper='-'">-</button></div>
       </div>
       <div class="row row-4">
-        <div class="col-3"><button id="one">1</button></div>
-        <div class="col-3"><button id="two">2</button></div>
-        <div class="col-3"><button id="three">3</button></div>
-        <div class="col-3"><button id="add">+</button></div>    
+        <div class="col-3"><button id="one" onclick="input(1)">1</button></div>
+        <div class="col-3"><button id="two" onclick="input(2)">2</button></div>
+        <div class="col-3"><button id="three" onclick="input(3)">3</button></div>
+        <div class="col-3"><button id="add" onclick="oper='+'">+</button></div>    
       </div>
       <div class="row row-5">
-        <div class="col-3"><button id="toggle">+/-</button></div>
-        <div class="col-3"><button id="zero">0</button></div>
-        <div class="col-3"><button id="decimal">.</button></div>
-        <div class="col-3"><button id="equals">=</button></div>
+        <div class="col-3"><button id="toggle" >+/-</button></div>
+        <div class="col-3"><button id="zero" onclick="input(0)">0</button></div>
+        <div class="col-3"><button id="decimal" >.</button></div>
+        <div class="col-3"><button id="equals" onclick="eq()">=</button></div>
       </div>
     </div>
   </body>

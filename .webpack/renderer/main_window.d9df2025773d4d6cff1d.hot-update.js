@@ -1,0 +1,28 @@
+"use strict";
+/*
+ * ATTENTION: An "eval-source-map" devtool has been used.
+ * This devtool is neither made for production nor for readable output files.
+ * It uses "eval()" calls to create a separate source file with attached SourceMaps in the browser devtools.
+ * If you are trying to read the output file, select a different devtool (https://webpack.js.org/configuration/devtool/)
+ * or disable the default devtool with "devtool: false".
+ * If you are looking for production-ready output files, see mode: "production" (https://webpack.js.org/configuration/mode/).
+ */
+self["webpackHotUpdatecalci"]("main_window",{
+
+/***/ "./src/renderer.js"
+/*!*************************!*\
+  !*** ./src/renderer.js ***!
+  \*************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var bootstrap_dist_css_bootstrap_min_css__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! bootstrap/dist/css/bootstrap.min.css */ \"./node_modules/bootstrap/dist/css/bootstrap.min.css\");\n/* harmony import */ var _index_css__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./index.css */ \"./src/index.css\");\n/**\n * This file will automatically be loaded by webpack and run in the \"renderer\" context.\n * To learn more about the differences between the \"main\" and the \"renderer\" context in\n * Electron, visit:\n *\n * https://electronjs.org/docs/latest/tutorial/process-model\n *\n * By default, Node.js integration in this file is disabled. When enabling Node.js integration\n * in a renderer process, please be aware of potential security implications. You can read\n * more about security risks here:\n *\n * https://electronjs.org/docs/tutorial/security\n */\n\n\n\n\nconsole.log(\n  '👋 This message is being logged by the renderer process, included via webpack',\n);\nlet num1 = 0;\nlet num2 = 0;\nlet result = 0;\nwindow.oper = \"\";\nwindow.dis =function(num = result) {\n  let d = document.getElementById(\"display\");\n  d.innerText = result;\n}\nwindow.allclear = function() {\n  num1 = 0;\n  num2 = 0;\n  result = 0;\n  dis()\n}\nwindow.input = function(num) {\n  dis(num);\n  if (num1 == 0) {\n    num1 = num;\n  } \n  else{\n    operator(oper,num);\n  }\n  result = num1;\n}\nwindow.operator = function(op='oper',num=0) {\n  if (op == \"+\") {\n    num1 += num;\n  } else if (op == \"-\") {\n    num1 -= num;\n  } else if (op == \"*\") {\n    num1 *= num;\n  } else if (op == \"/\") {\n    num1 /= num;\n  } else if (op == \"%\") {\n    num1 %= num;\n  }\n}\nwindow.eq\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiLi9zcmMvcmVuZGVyZXIuanMiLCJtYXBwaW5ncyI6Ijs7O0FBQUE7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7O0FBRThDO0FBQ3pCOztBQUVyQjtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQTtBQUNBO0FBQ0E7QUFDQSxJQUFJO0FBQ0o7QUFDQSxJQUFJO0FBQ0o7QUFDQSxJQUFJO0FBQ0o7QUFDQSxJQUFJO0FBQ0o7QUFDQTtBQUNBO0FBQ0EiLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly9jYWxjaS8uL3NyYy9yZW5kZXJlci5qcz84OGMwIl0sInNvdXJjZXNDb250ZW50IjpbIi8qKlxuICogVGhpcyBmaWxlIHdpbGwgYXV0b21hdGljYWxseSBiZSBsb2FkZWQgYnkgd2VicGFjayBhbmQgcnVuIGluIHRoZSBcInJlbmRlcmVyXCIgY29udGV4dC5cbiAqIFRvIGxlYXJuIG1vcmUgYWJvdXQgdGhlIGRpZmZlcmVuY2VzIGJldHdlZW4gdGhlIFwibWFpblwiIGFuZCB0aGUgXCJyZW5kZXJlclwiIGNvbnRleHQgaW5cbiAqIEVsZWN0cm9uLCB2aXNpdDpcbiAqXG4gKiBodHRwczovL2VsZWN0cm9uanMub3JnL2RvY3MvbGF0ZXN0L3R1dG9yaWFsL3Byb2Nlc3MtbW9kZWxcbiAqXG4gKiBCeSBkZWZhdWx0LCBOb2RlLmpzIGludGVncmF0aW9uIGluIHRoaXMgZmlsZSBpcyBkaXNhYmxlZC4gV2hlbiBlbmFibGluZyBOb2RlLmpzIGludGVncmF0aW9uXG4gKiBpbiBhIHJlbmRlcmVyIHByb2Nlc3MsIHBsZWFzZSBiZSBhd2FyZSBvZiBwb3RlbnRpYWwgc2VjdXJpdHkgaW1wbGljYXRpb25zLiBZb3UgY2FuIHJlYWRcbiAqIG1vcmUgYWJvdXQgc2VjdXJpdHkgcmlza3MgaGVyZTpcbiAqXG4gKiBodHRwczovL2VsZWN0cm9uanMub3JnL2RvY3MvdHV0b3JpYWwvc2VjdXJpdHlcbiAqL1xuXG5pbXBvcnQgJ2Jvb3RzdHJhcC9kaXN0L2Nzcy9ib290c3RyYXAubWluLmNzcyc7XG5pbXBvcnQgJy4vaW5kZXguY3NzJztcblxuY29uc29sZS5sb2coXG4gICfwn5GLIFRoaXMgbWVzc2FnZSBpcyBiZWluZyBsb2dnZWQgYnkgdGhlIHJlbmRlcmVyIHByb2Nlc3MsIGluY2x1ZGVkIHZpYSB3ZWJwYWNrJyxcbik7XG5sZXQgbnVtMSA9IDA7XG5sZXQgbnVtMiA9IDA7XG5sZXQgcmVzdWx0ID0gMDtcbndpbmRvdy5vcGVyID0gXCJcIjtcbndpbmRvdy5kaXMgPWZ1bmN0aW9uKG51bSA9IHJlc3VsdCkge1xuICBsZXQgZCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKFwiZGlzcGxheVwiKTtcbiAgZC5pbm5lclRleHQgPSByZXN1bHQ7XG59XG53aW5kb3cuYWxsY2xlYXIgPSBmdW5jdGlvbigpIHtcbiAgbnVtMSA9IDA7XG4gIG51bTIgPSAwO1xuICByZXN1bHQgPSAwO1xuICBkaXMoKVxufVxud2luZG93LmlucHV0ID0gZnVuY3Rpb24obnVtKSB7XG4gIGRpcyhudW0pO1xuICBpZiAobnVtMSA9PSAwKSB7XG4gICAgbnVtMSA9IG51bTtcbiAgfSBcbiAgZWxzZXtcbiAgICBvcGVyYXRvcihvcGVyLG51bSk7XG4gIH1cbiAgcmVzdWx0ID0gbnVtMTtcbn1cbndpbmRvdy5vcGVyYXRvciA9IGZ1bmN0aW9uKG9wPSdvcGVyJyxudW09MCkge1xuICBpZiAob3AgPT0gXCIrXCIpIHtcbiAgICBudW0xICs9IG51bTtcbiAgfSBlbHNlIGlmIChvcCA9PSBcIi1cIikge1xuICAgIG51bTEgLT0gbnVtO1xuICB9IGVsc2UgaWYgKG9wID09IFwiKlwiKSB7XG4gICAgbnVtMSAqPSBudW07XG4gIH0gZWxzZSBpZiAob3AgPT0gXCIvXCIpIHtcbiAgICBudW0xIC89IG51bTtcbiAgfSBlbHNlIGlmIChvcCA9PSBcIiVcIikge1xuICAgIG51bTEgJT0gbnVtO1xuICB9XG59XG53aW5kb3cuZXFcbiJdLCJuYW1lcyI6W10sInNvdXJjZVJvb3QiOiIifQ==\n//# sourceURL=webpack-internal:///./src/renderer.js\n\n}");
+
+/***/ }
+
+},
+/******/ function(__webpack_require__) { // webpackRuntimeModules
+/******/ /* webpack/runtime/getFullHash */
+/******/ __webpack_require__.h = () => ("51214125a78c01d99d0e");
+/******/ 
+/******/ }
+);
