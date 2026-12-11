@@ -15,7 +15,7 @@
         <div class="col-3"><button id="clear" onclick="allclear()">AC</button></div>
         <div class="col-3"><button id="modulo" onclick="oper='%'">%</button></div>
         <div class="col-3"><button id="divide" onclick="oper='/'">÷</button></div>
-        <div class="col-3"><button id="erase">⌫</button></div>
+        <div class="col-3"><button id="erase" onclick="undo()">⌫</button></div>
       </div>
       <div class="row row-2">
         <div class="col-3"><button id="seven" onclick="input(7)">7</button></div>
@@ -36,7 +36,7 @@
         <div class="col-3"><button id="add" onclick="oper='+'">+</button></div>    
       </div>
       <div class="row row-5">
-        <div class="col-3"><button id="toggle" >+/-</button></div>
+        <div class="col-3"><button id="toggle" onclick="toggle()">+/-</button></div>
         <div class="col-3"><button id="zero" onclick="input(0)">0</button></div>
         <div class="col-3"><button id="decimal" >.</button></div>
         <div class="col-3"><button id="equals" onclick="eq()">=</button></div>

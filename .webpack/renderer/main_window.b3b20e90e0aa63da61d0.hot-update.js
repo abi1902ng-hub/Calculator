@@ -14,14 +14,14 @@ self["webpackHotUpdatecalci"]("main_window",{
   \*************************/
 () {
 
-throw new SyntaxError("Module parse failed: Unexpected token (59:0)\nFile was parsed as module type 'javascript/auto'.\nYou may need an appropriate loader to handle this file type, currently no loaders are configured to process this file. See https://webpack.js.org/concepts#loaders\n  58 | window.\n> 59 | \n     | ^");
+throw new SyntaxError("Module parse failed: Unexpected token (67:0)\nFile was parsed as module type 'javascript/auto'.\nYou may need an appropriate loader to handle this file type, currently no loaders are configured to process this file. See https://webpack.js.org/concepts#loaders\n  66 | window.\n> 67 | \n     | ^");
 
 /***/ }
 
 },
 /******/ function(__webpack_require__) { // webpackRuntimeModules
 /******/ /* webpack/runtime/getFullHash */
-/******/ __webpack_require__.h = () => ("406d1dde0349eeb0d70e");
+/******/ __webpack_require__.h = () => ("d13ff74119c2f5587b95");
 /******/ 
 /******/ /* webpack/runtime/jsonp chunk loading */
 /******/ (() => {
