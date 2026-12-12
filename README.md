@@ -18,12 +18,12 @@ A simple desktop calculator built with Electron, HTML, CSS, JavaScript, and Boot
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/your-repository.git
+   https://github.com/abi1902ng-hub/Calculator
    ```
 
 2. Navigate to the project directory:
    ```bash
-   cd your-repository
+   cd Calculator
    ```
 
 3. Install dependencies:
